@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "flask",
+  "functions": {
+    "app.py": {
+      "includeFiles": "{data/*.json,data/mallmate-per-mall/*.json,data/mallmate-per-mall/*/floor-plans.json,templates/**}",
+      "excludeFiles": "{.env*,.venv/**,instance/**,tests/**,data/archived-malls/**,data/**/*.pdf,data/**/*.geojson}"
+    }
+  }
+}
